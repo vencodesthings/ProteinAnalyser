@@ -1,0 +1,1 @@
+a , g , t , c , leng = lengthAndCount(seqList)
